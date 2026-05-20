@@ -1,0 +1,14 @@
+GET http://localhost:5273
+
+####
+
+GET http://localhost:5273/downloads
+
+###
+PUT http://localhost:5273
+
+###
+DELETE http://localhost:5273
+
+###
+POST http://localhost:5273
